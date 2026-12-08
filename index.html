@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="ja" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>salon de Son（非公式のデザイン提案）</title>
+<meta name="description" content="salon de Son（サロンドソン）の公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。お店とは関係ありません。">
+<meta name="theme-color" content="#f1ece6">
+<link rel="preload" as="image" href="img/front.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400;1,6..96,500&family=IBM+Plex+Sans+JP:wght@400;500;600&family=Kaisei+Decol:wght@500;700&display=swap">
+<script>document.documentElement.className = "js";</script>
+<style>
+:root{
+  --gg:#f1ece6;--gg2:#e7dfd6;--ink:#3f3235;--mut:#7d6f70;--line:#d9cec4;
+  --rose:#b88580;--roseD:#9a6863;--mist:#cbd5c8;--plum:#4a3a3c;
+  --f-hd:"Kaisei Decol","Hiragino Mincho ProN","Yu Mincho",serif;
+  --f-tx:"IBM Plex Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --f-la:"Bodoni Moda","Didot","Times New Roman",serif;
+  --hd:76px;--pad:max(20px,5.2vw);--max:1180px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--hd)}
+body{margin:0;background:var(--gg);color:var(--ink);font-family:var(--f-tx);font-size:16px;line-height:2.05;letter-spacing:.05em;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--roseD);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
+.sec{padding-block:clamp(90px,12vw,170px)}
+.w{display:inline-block;white-space:nowrap}
+.en{font-family:var(--f-la);font-style:italic;font-size:clamp(1rem,1.4vw,1.15rem);color:var(--rose);margin:0 0 .8rem;letter-spacing:.06em}
+.en::before{content:"＊ ";font-style:normal;color:var(--line)}
+.h2{font-family:var(--f-hd);font-weight:500;font-size:clamp(1.65rem,3.3vw,2.4rem);line-height:1.7;letter-spacing:.1em;margin:0;text-wrap:balance}
+.h2 .ch{display:inline-block}
+.lead{color:var(--mut);margin:1.3rem 0 0;max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.8em;min-height:56px;padding:0 2em;border:1px solid var(--ink);color:var(--ink);text-decoration:none;letter-spacing:.14em;font-size:.92rem;transition:background .35s,color .35s}
+@media (hover:hover){.btn:hover{background:var(--ink);color:var(--gg)}}
+.btn.fill{background:var(--plum);border-color:var(--plum);color:#fff}
+@media (hover:hover){.btn.fill:hover{background:#2f2426}}
+.btn svg{width:18px;height:18px}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;height:calc(var(--hd) + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);transition:background .4s}
+.hd.sc{background:rgba(241,236,230,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hd-in{height:var(--hd);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;max-width:1440px;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.hd-l{display:flex;gap:1.6rem;font-size:.84rem;letter-spacing:.12em}
+.hd-l a{text-decoration:none;color:var(--mut);transition:color .3s}
+@media (hover:hover){.hd-l a:hover{color:var(--ink)}}
+.logo{text-decoration:none;text-align:center;line-height:1}
+.logo b{display:block;font-family:var(--f-la);font-style:italic;font-weight:400;font-size:1.75rem;letter-spacing:.02em}
+.logo small{display:block;font-size:.6rem;letter-spacing:.3em;color:var(--mut);margin-top:.25rem}
+.hd-r{display:flex;justify-content:flex-end;align-items:center;gap:1rem}
+.htel{text-decoration:none;font-family:var(--f-la);font-size:1.1rem;letter-spacing:.06em;white-space:nowrap}
+.burger{width:48px;height:48px;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:7px;padding:0 10px}
+.burger i{display:block;height:1px;background:var(--ink)}
+.burger i:nth-child(1){width:26px}.burger i:nth-child(2){width:18px}.burger i:nth-child(3){width:26px}
+@media (max-width:1000px){.hd-l{display:none}.hd-in{grid-template-columns:1fr auto}.logo{text-align:left}}
+@media (max-width:560px){.htel{display:none}}
+
+/* menu: a soft curtain falls */
+.np{position:fixed;inset:0;z-index:80;visibility:hidden;transition:visibility 0s .8s}
+.np.open{visibility:visible;transition:none}
+.np-bg{position:absolute;inset:0;background:var(--gg2);transform:translateY(-101%);transition:transform .8s cubic-bezier(.7,0,.2,1)}
+.np.open .np-bg{transform:none}
+.np-in{position:relative;height:100%;overflow-y:auto;display:flex;flex-direction:column;opacity:0;transition:opacity .3s;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.np.open .np-in{opacity:1;transition:opacity .5s .4s}
+.np-top{height:var(--hd);flex:none;display:flex;align-items:center;justify-content:space-between;max-width:1440px;width:100%;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.np-top b{font-family:var(--f-la);font-style:italic;font-weight:400;font-size:1.75rem}
+.np-x{width:48px;height:48px;border:0;background:none;cursor:pointer;position:relative}
+.np-x::before,.np-x::after{content:"";position:absolute;left:11px;top:23px;width:26px;height:1px;background:var(--ink);transform:rotate(30deg)}
+.np-x::after{transform:rotate(-30deg)}
+.np .wrap{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,100px);align-content:center;width:100%;padding-block:20px 48px}
+.np ul{list-style:none;margin:0;padding:0}
+.np li a{display:block;padding:.55rem 0;text-decoration:none;font-family:var(--f-hd);font-size:clamp(1.15rem,2.2vw,1.5rem);letter-spacing:.12em}
+.np li a small{display:block;font-family:var(--f-la);font-style:italic;font-size:.8rem;color:var(--rose);letter-spacing:.06em;line-height:1.2}
+@media (hover:hover){.np li a:hover{color:var(--roseD)}}
+.np-img{align-self:center}
+.np-img img{width:100%;max-width:380px;aspect-ratio:3/4;object-fit:cover;border-radius:200px 200px 0 0}
+.np-img p{margin:1rem 0 0;font-size:.88rem;color:var(--mut)}
+.np-img a{font-family:var(--f-la);font-size:1.6rem;text-decoration:none;color:var(--ink)}
+@media (max-width:760px){.np .wrap{grid-template-columns:1fr;align-content:start}.np-img img{display:none}}
+
+/* hero: a slow ribbon of arched photos drifts sideways */
+.hero{padding-top:calc(var(--hd) + clamp(24px,5vw,70px));position:relative;overflow:hidden}
+.hero-t{text-align:center;position:relative;z-index:2}
+.hero-k{font-family:var(--f-la);font-style:italic;color:var(--rose);font-size:clamp(1rem,1.6vw,1.25rem);margin:0 0 1rem;letter-spacing:.08em}
+.h1{font-family:var(--f-hd);font-weight:500;font-size:clamp(1.9rem,4.4vw,3.4rem);line-height:1.6;letter-spacing:.14em;margin:0}
+.h1 .ch{display:inline-block}
+.hero-l{margin:1.2rem auto 0;max-width:30em;color:var(--mut);font-size:.95rem}
+.rib{margin-top:clamp(36px,5vw,64px);overflow:hidden;padding-bottom:clamp(40px,6vw,80px)}
+.rib-in{display:flex;gap:clamp(14px,2vw,26px);width:max-content;will-change:transform}
+.rib figure{margin:0;flex:none;width:clamp(180px,22vw,300px)}
+.rib figure:nth-child(odd){margin-top:clamp(24px,4vw,56px)}
+.rib .ph{aspect-ratio:3/4;overflow:hidden;border-radius:999px 999px 0 0;background:var(--gg2)}
+.rib .ph img{width:100%;height:100%;object-fit:cover}
+.rib figcaption{font-family:var(--f-la);font-style:italic;font-size:.88rem;color:var(--mut);text-align:center;padding-top:.6rem}
+.hero-info{display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem 2.4rem;font-size:.86rem;color:var(--mut);border-top:1px solid var(--line);padding:1.1rem var(--pad) 0;margin-top:-1rem}
+.hero-info b{color:var(--ink);font-weight:600}
+
+/* philosophy */
+.ph2{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:clamp(40px,5vw,72px);border-top:1px solid var(--line)}
+.ph2 > div{padding:clamp(28px,4vw,56px) clamp(0px,3vw,48px) 0}
+.ph2 > div:first-child{padding-left:0;border-right:1px solid var(--line)}
+.ph2 h3{font-family:var(--f-hd);font-weight:500;font-size:clamp(1.25rem,2.2vw,1.6rem);letter-spacing:.14em;margin:0 0 1rem;display:flex;align-items:baseline;gap:1rem}
+.ph2 h3 span{font-family:var(--f-la);font-style:italic;font-size:2.6rem;color:var(--rose);line-height:1}
+.ph2 p{margin:0;color:#5c4f51}
+.ph2 q{display:block;font-family:var(--f-hd);font-size:1.05rem;margin:0 0 .8rem;quotes:"“" "”"}
+.ph2-img{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:clamp(12px,2vw,24px);margin-top:clamp(40px,5vw,72px);align-items:end}
+.ph2-img img{width:100%;object-fit:cover}
+.ph2-img .a{aspect-ratio:1}
+.ph2-img .b{aspect-ratio:4/3}
+.ph2-img .c{aspect-ratio:3/4}
+@media (max-width:760px){.ph2{grid-template-columns:1fr}.ph2 > div{padding:28px 0 0}.ph2 > div:first-child{border-right:0;padding-bottom:28px;border-bottom:1px solid var(--line)}.ph2-img{grid-template-columns:1fr 1fr}.ph2-img .b{grid-column:1/-1;order:-1}}
+
+/* plume */
+.plume{background:var(--plum);color:#f1e9e4;position:relative;overflow:hidden}
+.plume .en{color:#e0b3ad}
+.plume .lead{color:#cbbab8}
+.mist{position:absolute;inset:0;pointer-events:none;opacity:.5}
+.mist i{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.22),transparent);filter:blur(6px)}
+.pl-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);margin-top:clamp(40px,5vw,64px);position:relative}
+.feat{list-style:none;margin:0;padding:0;counter-reset:f}
+.feat li{padding:1.2rem 0;border-bottom:1px solid rgba(255,255,255,.14);display:grid;grid-template-columns:3.2rem minmax(0,1fr)}
+.feat li::before{content:attr(data-n);font-family:var(--f-la);font-style:italic;font-size:1.5rem;color:#e0b3ad;line-height:1.4}
+.feat b{display:block;font-family:var(--f-hd);font-weight:500;font-size:1.2rem;letter-spacing:.1em;color:#fff}
+.feat span{display:block;font-size:.9rem;color:#cbbab8;line-height:1.9;margin-top:.2rem}
+.worry p{margin:0 0 1rem;font-family:var(--f-hd);font-size:1.05rem;color:#fff}
+.worry ul{list-style:none;margin:0;padding:0}
+.worry li{padding:.8rem 0 .8rem 1.8rem;border-bottom:1px dashed rgba(255,255,255,.2);position:relative;font-size:.95rem}
+.worry li::before{content:"";position:absolute;left:0;top:1.35rem;width:10px;height:10px;border:1px solid #e0b3ad;border-radius:50%}
+.worry .vl{margin-top:1.6rem;display:flex;gap:1rem;align-items:center;font-size:.9rem;color:#cbbab8}
+.worry .vl img{width:110px;aspect-ratio:3/4;object-fit:cover;border-radius:60px 60px 0 0}
+@media (max-width:860px){.pl-g{grid-template-columns:1fr}}
+
+/* menu with length switch */
+.mn-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.4rem}
+.len{display:flex;border:1px solid var(--ink)}
+.len button{border:0;background:none;min-width:5.4em;min-height:50px;cursor:pointer;font-family:var(--f-la);font-style:italic;font-size:1.05rem;letter-spacing:.04em;transition:background .3s,color .3s}
+.len button + button{border-left:1px solid var(--ink)}
+.len button[aria-pressed="true"]{background:var(--ink);color:var(--gg)}
+.len-l{font-size:.82rem;color:var(--mut);margin:0 0 .4rem}
+.mtabs{display:flex;gap:0;margin-top:clamp(32px,4vw,52px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.mtabs::-webkit-scrollbar{display:none}
+.mtabs button{flex:none;border:0;background:none;padding:.9rem 1.2rem;cursor:pointer;font-family:var(--f-la);font-style:italic;font-size:1.1rem;color:var(--mut);position:relative;transition:color .3s}
+.mtabs button::after{content:"";position:absolute;left:1.2rem;right:1.2rem;bottom:-1px;height:2px;background:var(--rose);transform:scaleX(0);transition:transform .4s}
+.mtabs button[aria-selected="true"]{color:var(--ink)}
+.mtabs button[aria-selected="true"]::after{transform:none}
+.mp[hidden]{display:none}
+.mp{padding-top:1.4rem}
+.mp .note{font-size:.84rem;color:var(--mut);margin:0 0 1rem}
+.ml{list-style:none;margin:0;padding:0;columns:2;column-gap:clamp(32px,5vw,80px)}
+.ml li{break-inside:avoid;padding:1rem 0;border-bottom:1px solid var(--line)}
+.ml .r{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.ml b{font-family:var(--f-hd);font-weight:500;font-size:1.05rem;letter-spacing:.08em}
+.ml .p{font-family:var(--f-la);font-size:1.25rem;white-space:nowrap;letter-spacing:.02em}
+.ml .p small{font-family:var(--f-tx);font-size:.7rem;color:var(--mut);margin-left:.3rem}
+.ml .d{display:block;font-size:.84rem;color:var(--mut);line-height:1.85;margin-top:.3rem}
+.ml .tag{display:inline-block;font-size:.7rem;letter-spacing:.1em;color:var(--roseD);border:1px solid var(--rose);padding:0 .5em;margin-left:.5rem;vertical-align:middle;line-height:1.7}
+@media (max-width:760px){.ml{columns:1}}
+
+/* coupons */
+.cpn{background:var(--gg2)}
+.cp-l{list-style:none;margin:clamp(32px,4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,80px)}
+.cp-l li{padding:1.3rem 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.3rem 1.2rem;align-items:baseline}
+.cp-l b{font-family:var(--f-hd);font-weight:500;font-size:1.05rem;letter-spacing:.06em}
+.cp-l s{color:var(--mut);font-size:.85rem;font-family:var(--f-la)}
+.cp-l .p{font-family:var(--f-la);font-size:1.6rem;color:var(--roseD);white-space:nowrap;text-align:right}
+.cp-l span{grid-column:1/-1;font-size:.84rem;color:var(--mut);line-height:1.8}
+.cp-n{font-size:.84rem;color:var(--mut);margin:1.2rem 0 0}
+@media (max-width:760px){.cp-l{grid-template-columns:1fr}}
+
+/* spa */
+.spa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,100px);align-items:center}
+.spa-ph{position:relative}
+.spa-ph .a{width:78%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 0 0}
+.spa-ph .b{position:absolute;right:0;bottom:-8%;width:44%;aspect-ratio:1;object-fit:cover;border:8px solid var(--gg)}
+.spa dl{display:grid;grid-template-columns:minmax(0,1fr) auto;margin:1.6rem 0 0;border-top:1px solid var(--line)}
+.spa dt,.spa dd{margin:0;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.spa dd{font-family:var(--f-la);font-size:1.25rem;text-align:right}
+.spa dt small{display:block;font-size:.82rem;color:var(--mut)}
+@media (max-width:860px){.spa{grid-template-columns:1fr}.spa-ph{margin-bottom:10%}}
+
+/* staff */
+.stf{display:flex;gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:clamp(32px,4vw,56px);padding-bottom:6px;--gl:max(var(--pad),env(safe-area-inset-left),calc((100% - var(--max))/2 + var(--pad)));padding-left:var(--gl);padding-right:max(var(--pad),env(safe-area-inset-right));scroll-padding-left:var(--gl)}
+.stf::-webkit-scrollbar{display:none}
+.stf figure{flex:0 0 clamp(210px,22vw,270px);margin:0;scroll-snap-align:start;min-width:0}
+.stf img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
+.stf figcaption{padding-top:1rem}
+.stf b{font-family:var(--f-la);font-size:1.4rem;font-weight:400;letter-spacing:.06em;display:block;line-height:1.2}
+.stf b small{font-family:var(--f-tx);font-size:.72rem;color:var(--mut);margin-left:.5rem;letter-spacing:.1em}
+.stf .role{font-size:.78rem;color:var(--roseD);letter-spacing:.12em;margin:.3rem 0 .4rem;display:block}
+.stf p{margin:0;font-size:.85rem;color:#5c4f51;line-height:1.85}
+.stf-ctl{display:flex;justify-content:flex-end;gap:10px;margin-top:1.4rem}
+.stf-ctl button{width:50px;height:50px;border:1px solid var(--ink);background:none;cursor:pointer;display:grid;place-items:center;transition:opacity .3s,background .3s,color .3s}
+.stf-ctl button:disabled{opacity:.3;cursor:default}
+@media (hover:hover){.stf-ctl button:not(:disabled):hover{background:var(--ink);color:var(--gg)}}
+.stf-ctl svg{width:18px;height:18px}
+
+/* environment */
+.env{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,100px);align-items:center}
+.env img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.env p{margin:0 0 1rem;color:#5c4f51}
+.env .rec{margin-top:1.4rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.92rem}
+@media (max-width:860px){.env{grid-template-columns:1fr}}
+
+/* news */
+.news{list-style:none;margin:clamp(28px,4vw,44px) 0 0;padding:0;border-top:1px solid var(--line)}
+.news li{display:grid;grid-template-columns:8em minmax(0,1fr);gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
+.news time{font-family:var(--f-la);font-style:italic;color:var(--rose)}
+@media (max-width:520px){.news li{grid-template-columns:1fr;gap:0}}
+
+/* shop */
+.shop-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);margin-top:clamp(32px,4vw,56px);align-items:start}
+.info{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);border-top:1px solid var(--line)}
+.info dt,.info dd{margin:0;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.info dt{font-size:.85rem;color:var(--roseD);letter-spacing:.1em}
+.bigtel{display:block;font-family:var(--f-la);font-size:clamp(2.2rem,4.6vw,3.2rem);text-decoration:none;margin:1.8rem 0 .2rem;letter-spacing:.04em;line-height:1.2}
+.open{display:inline-flex;align-items:center;gap:.6rem;font-size:.9rem}
+.open i{width:8px;height:8px;border-radius:50%;background:#7c9a6f;box-shadow:0 0 0 4px rgba(124,154,111,.2)}
+.open.off i{background:var(--rose);box-shadow:0 0 0 4px rgba(184,133,128,.2)}
+.shop-r img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gmap{aspect-ratio:4/3;background:var(--gg2);margin-top:14px}
+.gmap iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.7)}
+@media (max-width:860px){.shop-g{grid-template-columns:1fr}}
+
+.ft{background:var(--plum);color:#cbbab8;padding-block:60px calc(40px + env(safe-area-inset-bottom,0px));font-size:.86rem;text-align:center}
+.ft b{font-family:var(--f-la);font-style:italic;font-weight:400;font-size:2rem;color:#fff}
+.ft p{margin:.5rem 0 0}
+.ft .dis{max-width:44em;margin:1.8rem auto 0;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);font-size:.78rem;line-height:1.9;color:#a99795;text-align:left}
+
+.js [data-rv]{opacity:0}
+@media (prefers-reduced-motion:reduce){.js [data-rv]{opacity:1}}
+@media (max-width:380px){.h2{font-size:1.32rem;letter-spacing:.04em}.h1{letter-spacing:.08em}}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <div class="hd-in">
+    <nav class="hd-l" aria-label="ページ内"><a href="#concept">こだわり</a><a href="#plume">プルーム</a><a href="#menu">メニュー</a><a href="#staff">スタッフ</a></nav>
+    <a class="logo" href="#top" aria-label="salon de Son トップへ"><b>salon de Son</b><small>サロンドソン 狭山ヶ丘</small></a>
+    <div class="hd-r">
+      <a class="htel" href="tel:0429480500">04-2948-0500</a>
+      <button class="burger" id="burger" aria-label="メニュー" aria-controls="np" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="np" id="np" role="dialog" aria-modal="true" aria-label="メニュー">
+  <div class="np-bg"></div>
+  <div class="np-in">
+    <div class="np-top"><b>salon de Son</b><button class="np-x" id="npX" aria-label="閉じる"></button></div>
+    <div class="wrap">
+      <ul>
+        <li><a href="#concept"><small>concept</small>心と髪に優しいサロン</a></li>
+        <li><a href="#plume"><small>plume</small>髪質改善プルーム</a></li>
+        <li><a href="#menu"><small>menu</small>メニューと料金</a></li>
+        <li><a href="#coupon"><small>coupon</small>はじめての方へ</a></li>
+        <li><a href="#spa"><small>head spa</small>ヴィラロドラ ヘッドスパ</a></li>
+        <li><a href="#staff"><small>staff</small>スタッフ紹介</a></li>
+        <li><a href="#shop"><small>shop</small>店舗案内</a></li>
+      </ul>
+      <div class="np-img">
+        <img src="img/chair.webp" width="822" height="1200" alt="" loading="lazy">
+        <p>ご予約・お問い合わせ</p>
+        <a href="tel:0429480500">04-2948-0500</a>
+        <p style="margin-top:.4rem">10:00〜20:00　火曜定休</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-t">
+    <p class="hero-k">a little special place</p>
+    <h1 class="h1" id="h1" data-split><span class="w">心と髪に、</span><span class="w">優しいサロン。</span></h1>
+    <p class="hero-l">女性ならではの感性で、丁寧なカウンセリングとこだわりのメニューを。狭山ヶ丘駅から徒歩2分の美容室です。</p>
+  </div>
+  <div class="rib" aria-label="サロンの写真">
+    <div class="rib-in" id="rib">
+      <figure><div class="ph"><img src="img/front.webp" width="1200" height="900" alt="白い扉の店構え" fetchpriority="high" style="object-position:40% 50%"></div><figcaption>entrance</figcaption></figure>
+      <figure><div class="ph"><img src="img/chair.webp" width="822" height="1200" alt="セット面の椅子とドライフラワー"></div><figcaption>salon</figcaption></figure>
+      <figure><div class="ph"><img src="img/dry1.webp" width="640" height="640" alt="ドライフラワーのシャンデリア"></div><figcaption>flowers</figcaption></figure>
+      <figure><div class="ph"><img src="img/short.webp" width="900" height="1200" alt="丸みのある大人のショートスタイル"></div><figcaption>short style</figcaption></figure>
+      <figure><div class="ph"><img src="img/clock.webp" width="640" height="640" alt="壁の時計とエアプランツ"></div><figcaption>interior</figcaption></figure>
+      <figure><div class="ph"><img src="img/dry2.webp" width="640" height="481" alt="棚に並ぶ瓶とドライフラワー"></div><figcaption>details</figcaption></figure>
+      <figure><div class="ph"><img src="img/back.webp" width="1200" height="900" alt="ツヤのあるボブの後ろ姿" style="object-position:40% 50%"></div><figcaption>color</figcaption></figure>
+      <figure><div class="ph"><img src="img/dry3.webp" width="640" height="640" alt="ユーカリと花のブーケ"></div><figcaption>botanical</figcaption></figure>
+    </div>
+  </div>
+  <p class="hero-info"><span><b>10:00〜20:00</b>（火曜定休）</span><span>所沢市狭山ヶ丘1-3005-26</span><span>狭山ヶ丘駅から<b>徒歩2分</b></span></p>
+</section>
+
+<section class="sec" id="concept" aria-labelledby="cnH">
+  <div class="wrap">
+    <p class="en">concept</p>
+    <h2 class="h2" id="cnH" data-split><span class="w">ちょっと特別な、</span><span class="w">お気に入りの場所に。</span></h2>
+    <div class="ph2">
+      <div data-rv>
+        <h3><span>i.</span>心に優しい</h3>
+        <q>ちょっと特別な お気に入りの場所</q>
+        <p>普段の生活から少し離れて、心を落ち着かせる空間。そんなお店でありたいと思っています。</p>
+      </div>
+      <div data-rv>
+        <h3><span>ii.</span>髪に優しい</h3>
+        <q>大事なのは仕上がりだけではなく、髪の健康</q>
+        <p>将来を見据えたお薬の選定、頭皮や髪に負担をかけない方法、ダメージに特化した特殊なトリートメント。髪の美しさを維持するお手伝いをさせていただきます。</p>
+      </div>
+    </div>
+    <div class="ph2-img">
+      <img class="a" src="img/sign.webp" width="640" height="640" alt="salon de Son のロゴ" loading="lazy" data-rv>
+      <img class="b" src="img/front2.webp" width="886" height="812" alt="グリーンに囲まれた店の入口" loading="lazy" data-rv>
+      <img class="c" src="img/shop03.webp" width="299" height="400" alt="レースのカーテンと照明" loading="lazy" data-rv>
+    </div>
+  </div>
+</section>
+
+<section class="plume sec" id="plume" aria-labelledby="plH">
+  <div class="mist" aria-hidden="true" id="mist"><i style="width:520px;height:520px;left:-120px;top:10%"></i><i style="width:420px;height:420px;right:-80px;top:40%"></i><i style="width:300px;height:300px;left:40%;bottom:-80px"></i></div>
+  <div class="wrap" style="position:relative">
+    <p class="en">plume</p>
+    <h2 class="h2" id="plH" data-split><span class="w">アミノイオン水の霧で、</span><span class="w">髪の若返りを。</span></h2>
+    <p class="lead">エリア初導入の「プルーム」。美しさを追求する女性の、エイジング毛に特化した本格髪質改善です。たっぷりの潤いをため込んで、髪がぷるっぷるに。限定サロンでしか扱っていないヘアケアメニューです。</p>
+    <div class="pl-g">
+      <ol class="feat">
+        <li data-rv data-n="01"><div><b>くりかえしても髪を傷めない</b><span>霧状のアミノイオン水をたっぷり含ませながらかけるので、傷みの心配はいりません。</span></div></li>
+        <li data-rv data-n="02"><div><b>嫌なニオイはゼロ</b><span>特許取得の専用パーマ液は、イヤな残り香がありません。</span></div></li>
+        <li data-rv data-n="03"><div><b>同じ日にカラーやパーマができる</b><span>髪を激しく傷めるので敬遠されていた、パーマ＋カラー、ストレート＋パーマも安心です。</span></div></li>
+        <li data-rv data-n="04"><div><b>頭皮ケアまで同時に</b><span>使うお水は美顔器にも使われるもの。頭皮の汚れを浮かして落とします。</span></div></li>
+      </ol>
+      <div class="worry" data-rv>
+        <p>こんなお悩みに、おすすめです</p>
+        <ul>
+          <li>パーマ・カラーの後のニオイが気になる</li>
+          <li>だんだん髪にハリがなくなってきた</li>
+          <li>毎月のカラーリングで髪がパサパサ</li>
+          <li>パーマをかけたいけど、傷むからイヤ</li>
+          <li>頭皮への負担が心配</li>
+        </ul>
+        <div class="vl"><img src="img/back.webp" width="1200" height="900" alt="プルームカラーで仕上げた髪" loading="lazy" style="object-position:40% 50%"><span>カラーをしているのに、施術後の髪の状態が良くなる「プルームカラー」。全体カラーに +2,200円で組み合わせられます。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="menu" aria-labelledby="mnH">
+  <div class="wrap">
+    <div class="mn-top">
+      <div><p class="en">menu</p><h2 class="h2" id="mnH" data-split><span class="w">メニューと料金</span></h2></div>
+      <div><p class="len-l">髪の長さで料金を表示</p><div class="len" id="len" role="group" aria-label="髪の長さ"><button type="button" aria-pressed="true" data-l="0">Short</button><button type="button" aria-pressed="false" data-l="1">Medium</button><button type="button" aria-pressed="false" data-l="2">Long</button></div></div>
+    </div>
+    <div class="mtabs" role="tablist" aria-label="メニューの種類" id="mtabs">
+      <button role="tab" aria-selected="true" aria-controls="m0" id="mt0">recommend</button>
+      <button role="tab" aria-selected="false" aria-controls="m1" id="mt1" tabindex="-1">cut</button>
+      <button role="tab" aria-selected="false" aria-controls="m2" id="mt2" tabindex="-1">color</button>
+      <button role="tab" aria-selected="false" aria-controls="m3" id="mt3" tabindex="-1">perm</button>
+      <button role="tab" aria-selected="false" aria-controls="m4" id="mt4" tabindex="-1">straight</button>
+      <button role="tab" aria-selected="false" aria-controls="m5" id="mt5" tabindex="-1">treatment</button>
+    </div>
+    <div class="mp" id="m0" role="tabpanel" aria-labelledby="mt0">
+      <p class="note">カットを含むメニューで指名予約の場合は、指名料 550円をいただいています。</p>
+      <ul class="ml">
+        <li><div class="r"><b>カット＋髪質改善プルームカラー<span class="tag">人気</span></b><span class="p" data-p="13750,14850,15950"></span></div></li>
+        <li><div class="r"><b>カット＋髪質改善プルームパーマ</b><span class="p" data-p="13750,14850,15950"></span></div></li>
+        <li><div class="r"><b>カット＋オーガニックカラー＋ヴィラロドラ ヘッドスパ</b><span class="p" data-p="14850,15950,17050"></span></div></li>
+        <li><div class="r"><b>カット＋プルームカラー＋ヴィラロドラ ヘッドスパ</b><span class="p" data-p="17050,18150,19250"></span></div></li>
+        <li><div class="r"><b>カット＋ヴィラロドラ ヘッドスパ</b><span class="p" data-p="8250"></span></div></li>
+      </ul>
+    </div>
+    <div class="mp" id="m1" role="tabpanel" aria-labelledby="mt1" hidden>
+      <p class="note">女性目線の感性と大人のカウンセリング力で、イメージを大事にしたカットをいたします。</p>
+      <ul class="ml">
+        <li><div class="r"><b>一般カット</b><span class="p" data-p="4950"></span></div></li>
+        <li><div class="r"><b>大学生・専門学校生</b><span class="p" data-p="4510"></span></div><span class="d">学生証の提示で</span></li>
+        <li><div class="r"><b>中高校生</b><span class="p" data-p="4180"></span></div></li>
+        <li><div class="r"><b>小学生</b><span class="p" data-p="3630"></span></div></li>
+        <li><div class="r"><b>小学生未満</b><span class="p" data-p="3080"></span></div></li>
+      </ul>
+    </div>
+    <div class="mp" id="m2" role="tabpanel" aria-labelledby="mt2" hidden>
+      <p class="note">カットしない場合は、シャンプーブロー代 1,100円をプラスします。</p>
+      <ul class="ml">
+        <li><div class="r"><b>ナチュラルカラー</b><span class="p" data-p="6600,7700,8800"></span></div><span class="d">6種類のハーブエキスと5種類のオーガニックハーブエキス。うるおい、つやめく髪色に。根元・ショートは同じ料金です。</span></li>
+        <li><div class="r"><b>1ヶ月以内のリタッチ</b><span class="p" data-p="5500"></span></div><span class="d">前回のカラーが当店の方に限ります。</span></li>
+        <li><div class="r"><b>デザインカラー</b><span class="p" data-p="9900"></span></div><span class="d">赤みの強い黒髪を、ブリーチなしで外国人風のやわらかな透明感に。</span></li>
+        <li><div class="r"><b>プルームカラー<span class="tag">おすすめ</span></b><span class="p" data-p="2200" data-plus></span></div><span class="d">全体カラーとの組み合わせで、毛先まで艶やかな上質カラーへ。</span></li>
+        <li><div class="r"><b>低刺激カラー</b><span class="p" data-p="6600,8800,9900"></span></div><span class="d">13種類のハーブや漢方薬を使った香草カラーやマニキュア。頭皮への刺激が気になる方へ。</span></li>
+        <li><div class="r"><b>ハイライト・ローライト（ポイント）</b><span class="p" data-p="3300" data-from></span></div><span class="d">デザインによって料金が変わります。ご相談ください。</span></li>
+      </ul>
+    </div>
+    <div class="mp" id="m3" role="tabpanel" aria-labelledby="mt3" hidden>
+      <p class="note">カットしない場合は、シャンプーブロー代 1,100円（ポイントパーマは 2,200円）をプラスします。</p>
+      <ul class="ml">
+        <li><div class="r"><b>パーマ</b><span class="p" data-p="6600,7700,8800"></span></div></li>
+        <li><div class="r"><b>プルームパーマ</b><span class="p" data-p="8800,9900,11000"></span></div><span class="d">特許取得のマシーンで、ミクロのイオン水の濃霧で潤いを。ダメージを治療しながら、ぷるふわな仕上がりに。</span></li>
+        <li><div class="r"><b>デジタルパーマ</b><span class="p" data-p="7700,8800,9900"></span></div><span class="d">タンパク質を補いながら、トリートメント成分でかける低温のデジタルパーマ。</span></li>
+        <li><div class="r"><b>プルームデジタルパーマ</b><span class="p" data-p="9900,11000,12100"></span></div><span class="d">かかりづらい方、もちが悪い方に。縮毛矯正とほぼ同じ工程でしっかりかけます。</span></li>
+        <li><div class="r"><b>前髪パーマ</b><span class="p" data-p="2200" data-from></span></div></li>
+        <li><div class="r"><b>その他の部分パーマ</b><span class="p" data-p="3300" data-from></span></div></li>
+      </ul>
+    </div>
+    <div class="mp" id="m4" role="tabpanel" aria-labelledby="mt4" hidden>
+      <p class="note">カットしない場合は、シャンプーブロー代 1,100円（ポイント縮毛矯正は 3,300円）をプラスします。</p>
+      <ul class="ml">
+        <li><div class="r"><b>プルーム髪質改善ストレート</b><span class="p" data-p="11000,13200,14300"></span></div><span class="d">エイジング毛で広がりやすくなった髪や、抑えたいボリュームを、ナチュラルにまとまりやすく。</span></li>
+        <li><div class="r"><b>プルーム縮毛矯正</b><span class="p" data-p="16500,17600,18700"></span></div><span class="d">“回復”をテーマにした健髪ストレート。くせをしっかり伸ばしたい方へ。根元は 13,200円〜。</span></li>
+        <li><div class="r"><b>前髪の縮毛矯正</b><span class="p" data-p="4400" data-from></span></div></li>
+        <li><div class="r"><b>顔周り（前髪込み）</b><span class="p" data-p="5500" data-from></span></div></li>
+      </ul>
+    </div>
+    <div class="mp" id="m5" role="tabpanel" aria-labelledby="mt5" hidden>
+      <p class="note">トリートメントのみでご来店の場合は、シャンプーブロー代 2,200円〜（髪質改善エイジングケアは 1,100円）をプラスします。</p>
+      <ul class="ml">
+        <li><div class="r"><b>髪質改善エイジングケア</b><span class="p" data-p="11000,12100,13200"></span></div><span class="d">くせやエイジング毛のうねり、膨らみをプルームで優しく抑えます。ご予約の際は「エイジングケア」とお伝えください。</span></li>
+        <li><div class="r"><b>オリジナルヘアエステ</b><span class="p" data-p="4400" data-from></span></div><span class="d">髪に必要な栄養を補給しながら、お悩みに合わせたトリートメントで保湿。</span></li>
+        <li><div class="r"><b>潤いトリートメント</b><span class="p" data-p="2200"></span></div><span class="d">シャンプーブースでのトリートメント。お時間が気になる方にも。</span></li>
+        <li><div class="r"><b>オゾントリートメント</b><span class="p" data-p="1100"></span></div><span class="d">血行促進や殺菌効果。一度経験するとやみつきになります。</span></li>
+        <li><div class="r"><b>ヘアセット</b><span class="p" data-p="4400"></span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cpn sec" id="coupon" aria-labelledby="cpH">
+  <div class="wrap">
+    <p class="en">for new guests</p>
+    <h2 class="h2" id="cpH" data-split><span class="w">はじめての方へ</span></h2>
+    <p class="lead">初回はカウンセリングがありますので、お時間に余裕を持ってお越しください。予約時と入店時にお伝えください（他の券との併用はできません）。</p>
+    <ul class="cp-l">
+      <li data-rv><b>カット＋プルームカラー</b><span class="p"><s>¥13,750</s>　¥9,900</span><span>エリア初のプルームで、ツヤツヤ髪質改善。ミディアム +1,100円、ロング +2,200円。</span></li>
+      <li data-rv><b>カット＋オーガニックカラー</b><span class="p"><s>¥11,550</s>　¥9,350</span><span>お肌や髪に優しく、ダメージを最小限にとどめる大人気メニュー。</span></li>
+      <li data-rv><b>プルームカラー＋シャンプーブロー</b><span class="p"><s>¥9,900</s>　¥9,350</span><span>カットなし。潤うアミノイオンで包み込む髪質改善カラー。</span></li>
+      <li data-rv><b>カット＋ヴィラロドラ アロマヘッドスパ</b><span class="p"><s>¥10,450</s>　¥8,800</span><span>その日の気持ちに合わせて、お好きなアロマの香りを選べます。</span></li>
+      <li data-rv><b>カット＋プルームパーマ</b><span class="p"><s>¥13,750</s>　¥10,450</span><span>髪を傷めずに、ぷるふわなパーマを。</span></li>
+      <li data-rv><b>カット＋プルーム縮毛矯正</b><span class="p"><s>¥21,450</s>　¥16,500</span><span>しっかりくせを伸ばしたい方へ。ミディアム +1,100円、ロング +2,200円。</span></li>
+    </ul>
+    <p class="cp-n">価格はすべて税込です。</p>
+  </div>
+</section>
+
+<section class="sec" id="spa" aria-labelledby="spH">
+  <div class="wrap spa">
+    <div class="spa-ph" data-rv>
+      <img class="a" src="img/chair.webp" width="822" height="1200" alt="やわらかな光の差すセット面" loading="lazy">
+      <img class="b" src="img/dry2.webp" width="640" height="481" alt="ドライフラワーと瓶" loading="lazy">
+    </div>
+    <div>
+      <p class="en">organic head spa</p>
+      <h2 class="h2" id="spH" data-split><span class="w">日常と違った、</span><span class="w">特別な癒しの時間。</span></h2>
+      <p class="lead">埼玉エリアでは数少ない、オーガニックヘアケア「Villa Lodola（ヴィラロドラ）」。ヨーロッパの代表的なオーガニック認証機関ICEAの厳しい基準をクリアし、全商品がオーガニック認証を取得しています。抜け毛や細毛、かゆみなど、大人の悩みにも。</p>
+      <dl>
+        <dt>ヴィラロドラスパ 20分コース</dt><dd>¥3,300</dd>
+        <dt>ヴィラロドラスパ 本格40分コース<small>アロマオイルの香りで、心身ともに癒します</small></dt><dd>¥5,500</dd>
+      </dl>
+      <p style="font-size:.84rem;color:var(--mut);margin:.8rem 0 0">カットしない場合は、シャンプーブロー代 2,200円をプラスします。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="staff" aria-labelledby="sfH" style="padding-top:0">
+  <div class="wrap">
+    <p class="en">staff</p>
+    <h2 class="h2" id="sfH" data-split><span class="w">大人の似合うスタイルを、</span><span class="w">ご提案します。</span></h2>
+  </div>
+  <div class="stf" id="stf" tabindex="0" aria-label="スタッフ（横にスクロールできます）">
+    <figure><img src="img/kyoko.webp" width="799" height="1060" alt="オーナー KYOKO" loading="lazy"><figcaption><b>KYOKO<small>キョウコ</small></b><span class="role">オーナー・スタイリスト歴20年</span><p>得意な技術は、アンニュイなボブ、ゆるめのモード、フェミニンミディ。愛犬はイタグレ。</p></figcaption></figure>
+    <figure><img src="img/miyuki.webp" width="900" height="1160" alt="スタイリスト MIYUKI" loading="lazy"><figcaption><b>MIYUKI<small>ミユキ</small></b><span class="role">スタイリスト歴19年</span><p>福岡出身、3人のママ。趣味はパン作り。心地良く癒される空間をつくります。</p></figcaption></figure>
+    <figure><img src="img/shiori.webp" width="800" height="1060" alt="スタイリスト SHIORI" loading="lazy"><figcaption><b>SHIORI<small>シオリ</small></b><span class="role">スタイリスト歴6年</span><p>ヘアケアのことなど、お気軽に相談してください。笑顔でお迎えします。</p></figcaption></figure>
+    <figure><img src="img/megumi.webp" width="799" height="1060" alt="スタイリスト MEGUMI" loading="lazy"><figcaption><b>MEGUMI<small>メグミ</small></b><span class="role">スタイリスト歴2年</span><p>メンズカットとヘッドスパが得意です。癒しのひとときをお届けします。</p></figcaption></figure>
+    <figure><img src="img/yuka.webp" width="900" height="1160" alt="アシスタント YUKA" loading="lazy"><figcaption><b>YUKA<small>ユカ</small></b><span class="role">アシスタント</span><p>素敵な時間をご提供します。ご来店をお待ちしております。</p></figcaption></figure>
+    <figure><img src="img/manami.webp" width="800" height="1060" alt="アシスタント MANAMI" loading="lazy"><figcaption><b>MANAMI<small>マナミ</small></b><span class="role">アシスタント</span><p>笑顔でお出迎えいたします。</p></figcaption></figure>
+    <figure><img src="img/natsumi.webp" width="800" height="1060" alt="アシスタント Natsumi" loading="lazy"><figcaption><b>Natsumi<small>ナツミ</small></b><span class="role">アシスタント</span><p>丁寧な対応を心がけています。</p></figcaption></figure>
+  </div>
+  <div class="wrap stf-ctl"><button id="sfP" aria-label="前のスタッフ"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M10 3 5 8l5 5"/></svg></button><button id="sfN" aria-label="次のスタッフ"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="m6 3 5 5-5 5"/></svg></button></div>
+</section>
+
+<section class="sec" aria-labelledby="evH" style="padding-top:0">
+  <div class="wrap env">
+    <img src="img/team.webp" width="1200" height="900" alt="食事会で笑顔のスタッフたち" loading="lazy" data-rv>
+    <div data-rv>
+      <p class="en">for our staff</p>
+      <h2 class="h2" id="evH" style="font-size:clamp(1.4rem,2.6vw,1.9rem)">女性が安心して、<br>輝ける場所に。</h2>
+      <p style="margin-top:1.2rem">女性の美容師が、ハードワークで体を壊したり、結婚や出産で美容師を辞めてしまうのを見てきました。女性独自の感覚を大切にしながら、スタッフの環境にも配慮しています。</p>
+      <p>たとえばシャンプー台。首が痛くなるという声が多かったので、ヘッドスパ用のシャンプー台に。お客様にリラックスしていただけて、スタッフの腰の負担も減らせます。</p>
+      <p class="rec">ただいまアシスタントを募集しています。サロン見学からでも、ぜひどうぞ。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="shop" aria-labelledby="shH" style="padding-top:0">
+  <div class="wrap">
+    <p class="en">news</p>
+    <ul class="news">
+      <li><time datetime="2026-07-13">2026.07.13</time><span>美容師さん！サロン見学からでも是非！ アシスタントさんを募集しています。</span></li>
+      <li><time datetime="2026-05-11">2026.05.11</time><span>STYLE『レイヤーボブ』 表面に軽くレイヤーを入れた、ふわっと柔らかなくびれスタイル。</span></li>
+      <li><time datetime="2026-05-08">2026.05.08</time><span>潤う、人気の『プルームカラー』 カラーをしているのに、施術後の髪の状態が良くなります。</span></li>
+    </ul>
+    <div style="margin-top:clamp(80px,10vw,140px)">
+      <p class="en">shop</p>
+      <h2 class="h2" id="shH" data-split><span class="w">狭山ヶ丘駅から、</span><span class="w">歩いて2分。</span></h2>
+    </div>
+    <div class="shop-g">
+      <div>
+        <dl class="info">
+          <dt>店名</dt><dd>salon de Son（サロン ド ソン）</dd>
+          <dt>代表</dt><dd>高田 響子</dd>
+          <dt>住所</dt><dd>埼玉県所沢市狭山ヶ丘1-3005-26</dd>
+          <dt>営業時間</dt><dd>10:00〜20:00<br><small style="color:var(--mut)">カットの受付は19:00、カット＋カラーの受付は18:00まで</small></dd>
+          <dt>定休日</dt><dd>毎週火曜日・不定休</dd>
+          <dt>アクセス</dt><dd>西武池袋線「狭山ヶ丘駅」から徒歩2分</dd>
+          <dt>駐車場</dt><dd>ありません。近くのコインパーキングをご利用ください。</dd>
+        </dl>
+        <a class="bigtel" href="tel:0429480500">04-2948-0500</a>
+        <span class="open" id="open"><i></i><span>10:00〜20:00</span></span>
+      </div>
+      <div class="shop-r">
+        <img src="img/front.webp" width="1200" height="900" alt="salon de Son の店構え" loading="lazy">
+        <div class="gmap" id="gmap" data-src="https://maps.google.com/maps?q=%E6%89%80%E6%B2%A2%E5%B8%82%E7%8B%AD%E5%B1%B1%E3%83%B6%E4%B8%981-3005-26&z=16&output=embed"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <b>salon de Son</b>
+    <p>埼玉県所沢市狭山ヶ丘1-3005-26　<span class="w">TEL 04-2948-0500</span></p>
+    <p class="dis">このページは、salon de Son の公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。お店とは関係のない第三者が作りました。料金や営業時間は変わっている場合があります。ご予約の前に、お電話でご確認ください。</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var G = window.gsap, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, MOB = matchMedia("(max-width:760px)").matches;
+  var $ = function(s, r){ return (r || document).querySelector(s); }, $$ = function(s, r){ return [].slice.call((r || document).querySelectorAll(s)); };
+  var fmt = function(n){ return Math.round(n).toLocaleString("en-US"); };
+  var hd = $("#hd"), lenis = null;
+
+  if (G && window.Lenis && !reduce){
+    lenis = new Lenis({lerp: .14, smoothWheel: true});
+    var lastDir = 0;
+    addEventListener("wheel", function(e){
+      var d = e.deltaY > 0 ? 1 : e.deltaY < 0 ? -1 : 0;
+      if (d && lastDir && d !== lastDir) lenis.targetScroll = lenis.animatedScroll + (lenis.velocity || 0) * 2;
+      if (d) lastDir = d;
+    }, {passive: true, capture: true});
+    lenis.on("scroll", tick);
+    G.ticker.add(function(t){ lenis.raf(t * 1000); });
+    G.ticker.lagSmoothing(0);
+  }
+  addEventListener("scroll", tick, {passive: true});
+  addEventListener("resize", tick);
+
+  /* menu */
+  var np = $("#np"), burger = $("#burger");
+  function openMenu(){ np.classList.add("open"); burger.setAttribute("aria-expanded", "true"); if (lenis) lenis.stop(); document.documentElement.style.overflow = "hidden"; setTimeout(function(){ $("#npX").focus(); }, 60); }
+  function closeMenu(){ if (!np.classList.contains("open")) return; np.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); if (lenis) lenis.start(); document.documentElement.style.overflow = ""; burger.focus({preventScroll: true}); }
+  burger.addEventListener("click", openMenu);
+  $("#npX").addEventListener("click", closeMenu);
+  addEventListener("keydown", function(e){ if (e.key === "Escape") closeMenu(); });
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var id = a.getAttribute("href"), el = id.length > 1 && id !== "#top" ? $(id) : null;
+      if (id !== "#top" && !el) return;
+      e.preventDefault();
+      var wasOpen = np.classList.contains("open"); closeMenu();
+      var off = -hd.offsetHeight + 1;
+      setTimeout(function(){
+        if (lenis) lenis.scrollTo(el || 0, {offset: el ? off : 0, duration: 1.2});
+        else scrollTo({top: el ? el.getBoundingClientRect().top + scrollY + off : 0, behavior: reduce ? "auto" : "smooth"});
+      }, wasOpen ? 350 : 0);
+    });
+  });
+
+  /* letters */
+  $$("[data-split]").forEach(function(h){
+    (function walk(n){
+      [].slice.call(n.childNodes).forEach(function(c){
+        if (c.nodeType === 3){
+          var f = document.createDocumentFragment();
+          c.textContent.split("").forEach(function(ch){ var s = document.createElement("span"); s.className = "ch"; s.textContent = ch; f.appendChild(s); });
+          n.replaceChild(f, c);
+        } else if (c.nodeType === 1 && c.tagName !== "BR") walk(c);
+      });
+    })(h);
+    h.setAttribute("aria-label", h.textContent);
+  });
+
+  /* menu: prices follow the chosen hair length */
+  (function(){
+    var L = 0, bs = $$("#len button");
+    function paint(anim){
+      $$(".ml .p").forEach(function(el){
+        var ps = el.getAttribute("data-p").split(",").map(Number), v = ps[Math.min(L, ps.length - 1)];
+        var txt = (el.hasAttribute("data-plus") ? "+" : "") + "¥" + fmt(v) + (el.hasAttribute("data-from") ? "〜" : "");
+        var same = ps.length === 1;
+        if (el.textContent === txt) return;
+        el.innerHTML = txt + (same ? "" : "<small>" + ["S", "M", "L"][L] + "</small>");
+        if (anim && G && !reduce && !same) G.fromTo(el, {opacity: 0, y: -8}, {opacity: 1, y: 0, duration: .4, ease: "power2.out"});
+      });
+    }
+    bs.forEach(function(b){ b.addEventListener("click", function(){ L = +b.getAttribute("data-l"); bs.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); paint(true); }); });
+    paint(false);
+    var ts = $$("#mtabs button");
+    function set(i){ ts.forEach(function(t, k){ var on = k === i; t.setAttribute("aria-selected", on ? "true" : "false"); t.tabIndex = on ? 0 : -1; $("#m" + k).hidden = !on; }); if (G && !reduce) G.fromTo($$("#m" + i + " li"), {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: .5, stagger: .05, ease: "power2.out"}); }
+    ts.forEach(function(t, k){
+      t.addEventListener("click", function(){ set(k); });
+      t.addEventListener("keydown", function(e){ var n = e.key === "ArrowRight" ? (k + 1) % ts.length : e.key === "ArrowLeft" ? (k + ts.length - 1) % ts.length : -1; if (n >= 0){ e.preventDefault(); ts[n].focus(); set(n); } });
+    });
+  })();
+
+  /* staff strip */
+  (function(){
+    var s = $("#stf"), fs = $$("figure", s), p = $("#sfP"), n = $("#sfN");
+    function step(){ return fs[1].offsetLeft - fs[0].offsetLeft; }
+    function upd(){ var max = s.scrollWidth - s.clientWidth; p.disabled = s.scrollLeft < 4; n.disabled = s.scrollLeft > max - 4; }
+    p.addEventListener("click", function(){ s.scrollBy({left: -step(), behavior: reduce ? "auto" : "smooth"}); });
+    n.addEventListener("click", function(){ s.scrollBy({left: step(), behavior: reduce ? "auto" : "smooth"}); });
+    s.addEventListener("keydown", function(e){ if (e.key === "ArrowRight"){ e.preventDefault(); n.click(); } if (e.key === "ArrowLeft"){ e.preventDefault(); p.click(); } });
+    s.addEventListener("scroll", upd, {passive: true}); addEventListener("resize", upd); upd();
+  })();
+
+  /* open now? 10:00-20:00, closed Tuesdays (irregular days not known) */
+  (function(){ var d = new Date(), w = d.getDay(), m = d.getHours() * 60 + d.getMinutes(), on = w !== 2 && m >= 600 && m < 1200, o = $("#open"); o.classList.toggle("off", !on); $("span", o).textContent = on ? "ただいま営業中です（20:00まで）" : (w === 2 ? "本日は定休日です" : "営業時間外です（10:00〜20:00）"); })();
+
+  /* one-way motion */
+  var items = [];
+  function oneWay(el, tl, line){ tl.pause(0); items.push({el: el, tl: tl, line: line || .88, on: false}); }
+  function tick(){
+    var vh = innerHeight;
+    for (var i = 0; i < items.length; i++){
+      var it = items[i], top = it.el.getBoundingClientRect().top;
+      if (!it.on && top < vh * it.line){ it.on = true; it.tl.restart(true); }
+      else if (it.on && top > vh + 40){ it.on = false; it.tl.pause(0); }
+    }
+    hd.classList.toggle("sc", scrollY > 30);
+  }
+
+  if (G && !reduce){
+    var KY = MOB ? .55 : 1;
+    $$("[data-split]").forEach(function(h){
+      oneWay(h, G.timeline().fromTo(h.querySelectorAll(".ch"), {opacity: 0, filter: "blur(6px)"}, {opacity: 1, filter: "blur(0px)", duration: 1.2, ease: "power2.out", stagger: .05}), .9);
+    });
+    $$("[data-rv]").forEach(function(el){
+      oneWay(el, G.timeline().fromTo(el, {opacity: 0, y: 36 * KY}, {opacity: 1, y: 0, duration: 1.2, ease: "power3.out"}), .9);
+    });
+    [".ph2", ".ph2-img", ".feat", ".cp-l"].forEach(function(sel){
+      var box = $(sel); if (!box) return;
+      items.forEach(function(it){ if (it.el.parentNode === box){ var n = [].indexOf.call(box.children, it.el); it.tl.delay(n * (MOB ? .06 : .12)); } });
+    });
+    // staff portraits rise one by one
+    oneWay($("#stf"), G.timeline().fromTo($$("#stf figure"), {opacity: 0, y: 50 * KY}, {opacity: 1, y: 0, duration: 1, ease: "power3.out", stagger: .1}), .9);
+    // mist drifts
+    $$("#mist i").forEach(function(m, i){ G.to(m, {x: i % 2 ? -60 : 70, y: i % 2 ? 40 : -30, duration: 9 + i * 2, ease: "sine.inOut", yoyo: true, repeat: -1}); });
+  } else {
+    $$("[data-rv]").forEach(function(el){ el.style.opacity = 1; });
+  }
+
+  /* map loads only when near */
+  var gm = $("#gmap"), mapOn = false;
+  function loadMap(){ if (mapOn) return; mapOn = true; var f = document.createElement("iframe"); f.title = "salon de Son の地図"; f.loading = "lazy"; f.referrerPolicy = "no-referrer-when-downgrade"; f.src = gm.getAttribute("data-src"); gm.appendChild(f); }
+  if ("IntersectionObserver" in window){ new IntersectionObserver(function(es, io){ if (es[0].isIntersecting){ loadMap(); io.disconnect(); } }, {rootMargin: "600px 0px"}).observe(gm); } else loadMap();
+
+  /* hero: the ribbon of arched photos drifts sideways by itself */
+  (function(){
+    var r = $("#rib");
+    r.innerHTML += r.innerHTML;
+    $$("figure", r).forEach(function(f, i){ if (i >= r.children.length / 2){ f.setAttribute("aria-hidden", "true"); var im = $("img", f); im.alt = ""; im.removeAttribute("fetchpriority"); } });
+    if (!G || reduce) return;
+    var tw = G.to(r, {xPercent: -50, duration: MOB ? 45 : 70, ease: "none", repeat: -1});
+    G.from($$("figure", r).slice(0, 6), {opacity: 0, y: 60, duration: 1.4, ease: "power3.out", stagger: .1, delay: .2});
+    r.addEventListener("mouseenter", function(){ G.to(tw, {timeScale: .25, duration: .8}); });
+    r.addEventListener("mouseleave", function(){ G.to(tw, {timeScale: 1, duration: .8}); });
+  })();
+
+  tick();
+  addEventListener("load", tick);
+})();
+</script>
+</body>
+</html>
